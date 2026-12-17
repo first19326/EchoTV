@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+// Flutter 3.44+ 将 CupertinoPageTransitionsBuilder 从 Material 库迁移到了 Cupertino 库
+import 'package:flutter/cupertino.dart' show CupertinoPageTransitionsBuilder;
 import 'package:google_fonts/google_fonts.dart';
 
 class ZenTheme {
