@@ -2,6 +2,10 @@
 cmake_minimum_required(VERSION 3.13)
 project(runner LANGUAGES CXX)
 
+# 新版编译器会将 libappindicator 的废弃告警视为错误（-Werror），
+# 这里对 deprecated-declarations 降级为普通告警，保证 tray_manager 插件可正常编译。
+add_compile_options(-Wno-error=deprecated-declarations)
+
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
 set(BINARY_NAME "echotv")
